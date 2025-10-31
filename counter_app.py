@@ -5,7 +5,7 @@ class CounterApp:
 # master はtkinter のルートウィンドウ（Tkインスタンス）を参照 
         self.master = master 
 # ウィンドウのタイトルを設定 
-        self.master.title("カウンターアプリ") 
+        self.master.title("カウンターアプリ改変版") 
 # ウィンドウサイズを設定 
         self.master.geometry("300x200") 
 # カウンターの初期値を0に設定 
